@@ -1,4 +1,4 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
+<img width="410" height="195" alt="image" src="https://github.com/user-attachments/assets/bb9f56df-6607-46a2-84da-e8d5a27d557f" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
 # IAPR-1- Module 1 - FoC
 ## 1. Implementation of basic C programs using Literals,Consonants, Variables, Data types.
 ## 2. Implementation of different categories of operators.
@@ -26,7 +26,27 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    // Printing an integer literal
+    printf("Integer literal: %d\n", 42);
+
+    // Printing a float literal (the 'f' suffix specifies a float instead of a double)
+    printf("Float literal: %.2f\n", 3.14f);
+
+    // Printing a character literal (enclosed in single quotes)
+    printf("Character literal: %c\n", 'A');
+
+    // Printing a string literal (enclosed in double quotes)
+    printf("String literal: %s\n", "Hello, C Programming!");
+
+    return 0;
+}
+
 # Output:
+<img width="432" height="197" alt="Screenshot 2026-12-20 190226" src="https://github.com/user-attachments/assets/4c9a0a24-15c3-41d1-b89a-ef5e260467f2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -56,8 +76,32 @@ Thus, the program was implemented and executed successfully, and the required ou
   Use `printf()` to display the values of `PI` and `DAYS`.     
 ### Step 6:  
   Stop
-# Program:
+# Program:#include <stdio.h>
+
+// 1. Macro Constant (handled by the preprocessor before compilation)
+#define PI 3.14159
+
+int main() {
+    // 2. Constant Variable (has a data type and memory location)
+    const float RADIUS = 5.0;
+    
+    // Attempting to modify RADIUS later will cause a compiler error:
+    // RADIUS = 10.0; // Error: assignment of read-only variable 'RADIUS'
+
+    float area = PI * RADIUS * RADIUS;
+    float circumference = 2 * PI * RADIUS;
+
+    printf("Radius: %.2f\n", RADIUS);
+    printf("Area of circle: %.2f\n", area);
+    printf("Circumference: %.2f\n", circumference);
+
+    return 0;
+}
+
 # Output:
+<img width="410" height="195" alt="Screenshot 2026-12-20 190522" src="https://github.com/user-attachments/assets/721b004f-a930-4f0d-bf65-33e75b18fa82" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -80,10 +124,29 @@ Thus, the program was implemented and executed successfully, and the required ou
    Display their values using printf().
 ### Step 5:    
    Stop
-# Program:
-# Output:
-# Result: 
+# Program:#include <stdio.h>
 
+int main() {
+    // 1. Variable declarations and initializations
+    int age = 21;
+    float temperature = 36.6f;
+    double pi = 3.14159265359;
+    char grade = 'A';
+
+    // 2. Printing the values using format specifiers
+    printf("Integer (age): %d\n", age);
+    printf("Float (temperature): %.2f\n", temperature);
+    printf("Double (pi): %.11lf\n", pi);
+    printf("Character (grade): %c\n", grade);
+
+    return 0;
+}
+
+# Output:
+<img width="411" height="180" alt="Screenshot 2026-12-20 190848" src="https://github.com/user-attachments/assets/095d62f6-54cb-4ca8-a4d1-97ec53c6e517" />
+
+# Result: 
+A C program to declare, initialize, and print integer, float, double, and character variables was compiled and executed successfully, producing the expected output with accurate format specifiers.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
@@ -119,8 +182,44 @@ Thus, the program was implemented and executed successfully, and the required ou
   Display the results of all operations using printf().
 ### Step 8:   
   Stop
-# Program:
+# Program:#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Arithmetic Operations
+    printf("\nArithmetic Operations:\n");
+    printf("Addition: %d + %d = %d\n", a, b, a + b);
+    printf("Subtraction: %d - %d = %d\n", a, b, a - b);
+    printf("Multiplication: %d * %d = %d\n", a, b, a * b);
+
+    if (b != 0) {
+        printf("Division: %d / %d = %d\n", a, b, a / b);
+        printf("Remainder: %d %% %d = %d\n", a, b, a % b);
+    } else {
+        printf("Division: Cannot divide by zero\n");
+        printf("Remainder: Cannot divide by zero\n");
+    }
+
+    // Bitwise Operations
+    printf("\nBitwise Operations:\n");
+    printf("Bitwise AND: %d & %d = %d\n", a, b, a & b);
+    printf("Bitwise OR: %d | %d = %d\n", a, b, a | b);
+    printf("Bitwise XOR: %d ^ %d = %d\n", a, b, a ^ b);
+    printf("Left Shift: %d << %d = %d\n", a, b, a << b);
+    printf("Right Shift: %d >> %d = %d\n", a, b, a >> b);
+    printf("Bitwise NOT of %d: ~%d = %d\n", a, a, ~a);
+    printf("Bitwise NOT of %d: ~%d = %d\n", b, b, ~b);
+
+    return 0;
+}
+
 # Output:
+<img width="451" height="586" alt="Screenshot 2026-12-20 191934" src="https://github.com/user-attachments/assets/c919132f-6eb3-463e-80ad-cc49fff39dd1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -164,8 +263,34 @@ Thus, the program was implemented and executed successfully, and the required ou
    Print "Special Symbol".
 ### Step 8:   
   Stop
-# Program:
+# Program:#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter any character: ");
+    scanf(" %c", &ch);
+
+    // Nested ternary operator to classify the character
+    printf("'%c' is a %s.\n", ch,
+        ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ? (
+            (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+             ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') 
+            ? "Vowel" 
+            : "Consonant"
+        ) : (
+            (ch >= '0' && ch <= '9') 
+            ? "Digit" 
+            : "Special Symbol"
+        )
+    );
+
+    return 0;
+}
+
 # Output:
+<img width="421" height="210" alt="Screenshot 2026-12-20 192118" src="https://github.com/user-attachments/assets/b9665434-9ef5-458b-b51c-42d3a8b64d85" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
